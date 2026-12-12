@@ -8,7 +8,7 @@
 // invalidación deja de ser un paso manual que se olvida.
 
 // BEGIN:CACHE
-const CACHE_NAME = "herramientas-ia-421fd350";
+const CACHE_NAME = "herramientas-ia-962f80fa";
 // END:CACHE
 
 // BEGIN:ASSETS
