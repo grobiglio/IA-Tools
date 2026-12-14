@@ -312,19 +312,6 @@
             "en": "https://docs.n8n.io/"
           },
           "tutorial": "https://youtube.com/playlist?list=PLMkO9wseBDZaCdUOXuKkSAanXgyRoTITl&si=IkzevIdijDCCt6Gu"
-        },
-        {
-          "id": "opal",
-          "nombre": "OPAL",
-          "url": "https://opal.google/",
-          "logo": "logo_opal.png",
-          "alt": "Google Opal Logo",
-          "modalTitulo": "Opal (Google Labs)",
-          "descripcionHtml": "Opal es un experimento de Google Labs para armar mini aplicaciones de IA describiéndolas en lenguaje natural, sin escribir código. Lo que se obtiene no es una respuesta suelta sino un flujo de trabajo visual —una cadena de prompts, modelos y herramientas— que se puede retocar paso por paso, probar y compartir con un enlace para que otros lo usen.",
-          "enlaces": {
-            "en": "https://developers.google.com/opal/overview"
-          },
-          "tutorial": null
         }
       ]
     },
@@ -418,6 +405,18 @@
             "es": "https://es.wikipedia.org/wiki/Codex_(agente_de_inteligencia_artificial)"
           },
           "tutorial": "https://youtube.com/playlist?list=PLMkO9wseBDZawlL4oimTG1d9xED-bEWDW&si=0bdOj1BmjXkS7vVV"
+        },
+        {
+          "id": "opencode",
+          "nombre": "OpenCode",
+          "url": "https://opencode.ai/",
+          "logo": "logo_opencode.png",
+          "descripcionHtml": "OpenCode es un agente de programación de código abierto, desarrollado por Anomaly. Como Claude Code o Codex, recibe la tarea en lenguaje natural y trabaja sobre el proyecto que está en la computadora, pero no está atado a un solo proveedor: permite elegir entre modelos de muchas empresas, e incluso usar modelos locales. Se puede empezar con modelos gratuitos, conectar una clave de API propia o aprovechar una suscripción de ChatGPT o GitHub Copilot. Funciona desde la terminal y también como aplicación de escritorio. Conviene revisar las condiciones de cada modelo gratuito, porque algunos usan los datos enviados para mejorar el servicio.",
+          "enlaces": {
+            "en": "https://opencode.ai/docs/",
+            "es": "https://opencode.ai/docs/es/"
+          },
+          "tutorial": "https://youtube.com/playlist?list=PLCpBtfdeKqCw&si=3SjRXOUyadDkWLio"
         }
       ]
     },

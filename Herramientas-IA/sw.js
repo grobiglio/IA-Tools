@@ -8,7 +8,7 @@
 // invalidación deja de ser un paso manual que se olvida.
 
 // BEGIN:CACHE
-const CACHE_NAME = "herramientas-ia-962f80fa";
+const CACHE_NAME = "herramientas-ia-26f11a91";
 // END:CACHE
 
 // BEGIN:ASSETS
@@ -46,7 +46,6 @@ const ASSETS = [
   "./logo_notion.png",
   "./logo_make.png",
   "./logo_n8n.png",
-  "./logo_opal.png",
   "./logo_ia_studio.png",
   "./logo_lovable.png",
   "./logo_replit.png",
@@ -54,6 +53,7 @@ const ASSETS = [
   "./logo_cursor.png",
   "./logo_claudecode.png",
   "./logo_codex.png",
+  "./logo_opencode.png",
   "./logo_runway.png",
   "./logo_midjourney.png",
   "./logo_flux.png",
